@@ -1,0 +1,21 @@
+{
+  "model": "Gradient Boosting",
+  "fitur": [
+    "hour",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "is_rush_hour",
+    "is_holiday",
+    "temp_c",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "weather_main"
+  ],
+  "metrik_uji": {
+    "MAE": 236.627,
+    "RMSE": 396.71,
+    "R2": 0.959
+  }
+}

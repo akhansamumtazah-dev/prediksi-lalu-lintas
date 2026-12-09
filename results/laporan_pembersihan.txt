@@ -1,0 +1,6 @@
+Jumlah baris awal: 48,204
+Duplikat waktu dihapus: 7,629
+Jumlah tanggal libur: 53
+Outlier suhu (0 K) dihapus: 10
+Outlier curah hujan dihapus: 1
+Jumlah baris akhir: 40,564

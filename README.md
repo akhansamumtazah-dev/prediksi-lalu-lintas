@@ -93,7 +93,7 @@ Detail jumlah baris yang dihapus ada di `results/laporan_pembersihan.txt`.
 
 ![Pengaruh cuaca](images/pengaruh_cuaca.png)
 
-**Temuan utama:** *(isi setelah menjalankan `python src/eda.py`, misalnya puncak lalu lintas pada jam berangkat dan pulang kerja di hari kerja, volume akhir pekan lebih rendah dan merata, dsb.)*
+**Temuan utama:** Lalu lintas paling padat pada jam berangkat dan pulang kerja di hari kerja, sedangkan akhir pekan lebih rendah dan merata.
 
 ## Pemodelan & Evaluasi
 
@@ -101,11 +101,11 @@ Data dibagi **berdasarkan waktu**: 80% data terlama untuk pelatihan dan 20% data
 
 | Model | MAE | RMSE | R² |
 |---|---|---|---|
-| Linear Regression (baseline) | … | … | … |
-| Random Forest | … | … | … |
-| Gradient Boosting | … | … | … |
+| Linear Regression (baseline) | 1169,3 | 1374,0 | o,514 |
+| Random Forest | 246,1 | 419,5 | 0,955 |
+| Gradient Boosting | 236,6 | 396,7 | 0,959 |
 
-*(Salin angka dari `results/perbandingan_model.csv` setelah menjalankan `python src/train.py`.)*
+
 
 ![Prediksi vs aktual](images/prediksi_vs_aktual.png)
 ![Feature importance](images/feature_importance.png)

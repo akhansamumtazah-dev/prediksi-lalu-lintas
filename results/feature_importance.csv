@@ -1,0 +1,13 @@
+,0
+hour,0.8366
+day_of_week,0.0563
+is_weekend,0.0503
+temp_c,0.0158
+is_holiday,0.0122
+is_rush_hour,0.0119
+month,0.0095
+clouds_all,0.0038
+rain_1h,0.001
+weather_main_Clouds,0.0008
+weather_main_Snow,0.0005
+weather_main_Clear,0.0005
