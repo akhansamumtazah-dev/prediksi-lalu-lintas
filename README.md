@@ -1,4 +1,5 @@
 # 🚦 Prediksi Volume Lalu Lintas Berbasis AI
+🔗 **Aplikasi online:** https://prediksi-lalu-lintas-hnhw2coamsspruhvf3mmyt.streamlit.app/
 
 **Team-Based Project UAS — Pengantar AI (Kecerdasan Buatan)**
 Tema: *Inovasi Transportasi Berbasis AI*
