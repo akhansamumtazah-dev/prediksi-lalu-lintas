@@ -148,8 +148,8 @@ streamlit run app.py
 
 | Nama | NIM | Tugas |
 |---|---|---|
-| … | … | Pembersihan data (`preprocessing.py`) |
-| … | … | EDA & visualisasi (`eda.py`) |
-| … | … | Pemodelan & evaluasi (`train.py`) |
-| … | … | Aplikasi & prediksi (`predict.py`, `app.py`) |
-| … | … | Dokumentasi (`README.md`) |
+| Azighah Khansa M | 21108052610021 | Pembersihan data (`preprocessing.py`) |
+| Alifah Syifaunisma | 21108052610009 | EDA & visualisasi (`eda.py`) |
+| Citra Trisna Lestari | 21108052610032 | Pemodelan & evaluasi (`train.py`) |
+| Azighah Khansa M | 21108052610021 | Aplikasi & prediksi (`predict.py`, `app.py`) |
+| Azighah Khansa M | 21108052610021 | Dokumentasi (`README.md`) |
