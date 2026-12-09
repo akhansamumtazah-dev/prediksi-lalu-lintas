@@ -1,0 +1,18 @@
+# Data mentah & hasil olahan (diunduh/dibuat ulang lewat script)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Sistem
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
